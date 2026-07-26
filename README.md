@@ -14,7 +14,7 @@ Pacman played on the actual LandTiger:
 
 Pacman played on the LandTiger Simulator:
 
-Full Video Showcase (Audio Italian only) [Youtube](https://youtu.be/DfqxWQWgZqA)
+Full Video Showcase (Audio Italian only) [Full Video](https://drive.google.com/file/d/1j2AV3lg4RsAEzcr1QZXSaCkMYEUuo-0v/view?usp=sharing)
 
 ![Packman Simulator](_readme_res/ASE%20ExtraPoint%201%20-%20Video.gif)
 
